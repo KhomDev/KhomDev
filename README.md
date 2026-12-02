@@ -32,7 +32,7 @@ Available for private audits · every finding proven on the real contracts
 
 [![HackenProof](https://img.shields.io/badge/HackenProof-20_paid_·_3_High_·_rank_%23215-e23b32?style=for-the-badge&labelColor=0c0b0a)](https://hackenproof.com/hackers/KhomDev)
 [![Rejections](https://img.shields.io/badge/Rejection_log-113_logged_·_55.8%25_preventable-f4f0e8?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/#dataset)
-[![Writing](https://img.shields.io/badge/Writing-25_articles-a39b90?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/research/)
+[![Writing](https://img.shields.io/badge/Writing-28_articles-a39b90?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/research/)
 
 </div>
 
