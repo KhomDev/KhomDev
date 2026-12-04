@@ -1,19 +1,9 @@
-<!--
-  DRAFT for KhomDev/KhomDev profile README.
-  Not committed. Not pushed. Review before anything goes to GitHub.
--->
-
 <div align="center">
 
 <img src="assets/khomdev-banner.gif" alt="KhomDev: blockchain security engineer, DeFi audits. Solana, NEAR, EVM, Rust." width="1200" />
 
 **New:** [**Rugproof**](https://github.com/KhomDev/rugproof): a free Solana security path, from Rust basics to code that can't be rugged.
 
-<!--
-  Hero banner (option 2, approved): custom still, 1200×400.
-  Source: assets/banner.svg (Switzer embedded). Also assets/banner@2x.png.
-  Built programmatically (SVG → PNG via headless Chrome). Not committed yet.
--->
 <img src="assets/banner.png" alt="KhomDev — I find bugs in smart contracts before someone else does." width="1200" />
 
 # KhomDev
@@ -44,8 +34,9 @@ Audit tools first, then the Solana learning path, then the Vyper and NEAR work. 
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **[realism-gate](https://github.com/KhomDev/realism-gate)** | Does the proof prove the claim? A Rust CLI that reads Foundry, Solana and Move PoCs and binds each report claim to `SHOWN`, `NOT SHOWN`, `CONTRADICTED`, or `NOT CHECKABLE`. v1.4.0. | [GitHub](https://github.com/KhomDev/realism-gate) · [crates.io](https://crates.io/crates/realism-gate) |
-| **[priorart](https://github.com/KhomDev/priorart)** | Is it new, in scope, and payable? Offline dossiers from the program files you already saved — known issues, prior audits, exclusion clauses, payout tiers. Retrieval only: it never says “duplicate”. v0.2.2. The 113-rejection dataset lives here. | [GitHub](https://github.com/KhomDev/priorart) · [crates.io](https://crates.io/crates/priorart) |
+| **[realism-gate](https://github.com/KhomDev/realism-gate)** | Does the proof prove the claim? A Rust CLI that reads Foundry, Solana and Move PoCs and binds each report claim to `SHOWN`, `NOT SHOWN`, `CONTRADICTED`, or `NOT CHECKABLE`. 20 rules, JSON/SARIF, a GitHub Action and a read-only MCP server. v1.5.9. | [GitHub](https://github.com/KhomDev/realism-gate) · [crates.io](https://crates.io/crates/realism-gate) |
+| **[priorart](https://github.com/KhomDev/priorart)** | Is it new, in scope, and payable? Offline dossiers from the program files you already saved — known issues, prior audits, exclusion clauses, payout tiers. Retrieval only: it never says “duplicate”. v0.2.3. The 113-rejection dataset lives here. | [GitHub](https://github.com/KhomDev/priorart) · [crates.io](https://crates.io/crates/priorart) |
+| **[suspect](https://github.com/KhomDev/suspect)** | Which assumption can an attacker break? Reads an Anchor program and prints an account-constraint map: per instruction, each account's constraints and guards, accounts with nothing bound, and instructions that disagree about the same state. Ranked attack hypotheses are experimental and off by default until they pass a published precision gate. v0.1.0, in development. | [GitHub](https://github.com/KhomDev/suspect) · [release](https://github.com/KhomDev/suspect/releases/tag/v0.1.0) |
 | **[Rugproof](https://github.com/KhomDev/rugproof)** | From Rust basics to code that can't be rugged. A free Solana security path in five guides: Rust, accounts and PDAs, Anchor internals, auditing and the Agave runtime, then 16 bug classes and real exploits (Wormhole, Cashio, Mango and more) with vulnerable code next to the fix. Tested Rust exercises. | [GitHub](https://github.com/KhomDev/rugproof) |
 | **[vyper-scales](https://github.com/KhomDev/vyper-scales)** | Open evidence tooling for Vyper: cross-contract seam coverage (`seamcheck`), compiler semantic diffs, and a signature compatibility matrix. Unparsed `extcall` / `raw_call` is `UNASSESSED`, not a silent skip. | [GitHub](https://github.com/KhomDev/vyper-scales) |
 | **[TriagePay](https://github.com/KhomDev/TriagePay)** | A policy wallet on NEAR for AI agents that pay per call (x402). The agent signs; the contract decides. Prompt-injected payees are refused on chain. | [GitHub](https://github.com/KhomDev/TriagePay) · [demo](https://triagepay-demo.vercel.app) |
@@ -62,14 +53,22 @@ Also public: the four Flywheel Vyper protocols on GitLab — [tare](https://gitl
 
 ## Record
 
-The numbers on [khomdev.org](https://khomdev.org), 27 Nov 2026:
+The numbers on [khomdev.org](https://khomdev.org), 4 Dec 2026:
 
 - **20 paid findings** across 50 programs — **3 High**, 17 Low — every one accepted by the team that owned the code
-- **HackenProof** leaderboard **#215**, 597 reputation
+- **HackenProof** leaderboard **#215**, 607 reputation
 - **113 rejected reports**, logged in the open — **55.8%** could have been stopped from the public record
 - Public credit from [Ledgity Yield](https://khomdev.org/record/ledgity-migration-boundary/) for a private yield-accounting disclosure
 
 I pin scope to a commit, try to break the invariants the protocol depends on, and report only what I've proven with a test against the real contracts.
+
+---
+
+## Merged upstream
+
+20 pull requests merged into production tooling and protocols, code and docs. Full list with one line each on the [CV](https://khomdev.org/cv/).
+
+**foundry-rs/foundry** [#18697](https://github.com/foundry-rs/foundry/pull/18697) · **foundry-rs/starknet-foundry** [#4729](https://github.com/foundry-rs/starknet-foundry/pull/4729) · **rustsec/rustsec** [#1789](https://github.com/rustsec/rustsec/pull/1789), [#1794](https://github.com/rustsec/rustsec/pull/1794) · **anza-xyz/solana-sdk** [#1094](https://github.com/anza-xyz/solana-sdk/pull/1094) · **anza-xyz/cargo-build-sbf** [#124](https://github.com/anza-xyz/cargo-build-sbf/pull/124), [#126](https://github.com/anza-xyz/cargo-build-sbf/pull/126) · **anza-xyz/wincode** [#528](https://github.com/anza-xyz/wincode/pull/528) · **LiteSVM/litesvm** [#468](https://github.com/LiteSVM/litesvm/pull/468) · **solana-foundation/surfpool** [#980](https://github.com/solana-foundation/surfpool/pull/980), [#981](https://github.com/solana-foundation/surfpool/pull/981) · **solana-foundation/kora** [#791](https://github.com/solana-foundation/kora/pull/791) · **codama-idl/codama** [#1292](https://github.com/codama-idl/codama/pull/1292) · **near/nearcore** [#16943](https://github.com/near/nearcore/pull/16943) · **near/mpc** [#5227](https://github.com/near/mpc/pull/5227), [#5243](https://github.com/near/mpc/pull/5243) · **near/near-token-rs** [#30](https://github.com/near/near-token-rs/pull/30) · **out-layer/outlayer** [#43](https://github.com/out-layer/outlayer/pull/43) · **x402-foundation/x402** [#4327](https://github.com/x402-foundation/x402/pull/4327), [#4431](https://github.com/x402-foundation/x402/pull/4431)
 
 ---
 
