@@ -98,5 +98,5 @@ I pin scope to a commit, try to break the invariants the protocol depends on, an
 - X — [@YKhomenkov](https://x.com/YKhomenkov)
 - Email — [yuriykhomenkov@gmail.com](mailto:yuriykhomenkov@gmail.com)
 
-If you are a researcher: the data is free, and both tools run offline with no account.  
+If you are a researcher: the data is free, and the tools run offline with no account.  
 If you are a team: I am available for scoped review, and I will tell you what I could not break.
