@@ -24,7 +24,7 @@ Available for private audits · every finding proven on the real contracts
 
 <br />
 
-[![HackenProof](https://img.shields.io/badge/HackenProof-20_paid_·_3_High_·_rank_%23215-e23b32?style=for-the-badge&labelColor=0c0b0a)](https://hackenproof.com/hackers/KhomDev)
+[![HackenProof](https://img.shields.io/badge/HackenProof-20_paid_·_3_High_·_rank_%23193-e23b32?style=for-the-badge&labelColor=0c0b0a)](https://hackenproof.com/hackers/KhomDev)
 [![Rejections](https://img.shields.io/badge/Rejection_log-113_logged_·_55.8%25_preventable-f4f0e8?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/#dataset)
 [![Writing](https://img.shields.io/badge/Writing-31_articles-a39b90?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/research/)
 
@@ -68,10 +68,10 @@ All 31 articles: [khomdev.org/research](https://khomdev.org/research/).
 
 ## Record
 
-The numbers on [khomdev.org](https://khomdev.org), 4 Dec 2026:
+The numbers on [khomdev.org](https://khomdev.org), 20 Dec 2026:
 
-- **20 paid findings** across 50 programs — **3 High**, 17 Low — every one accepted by the team that owned the code
-- **HackenProof** leaderboard **#215**, 607 reputation
+- **20 paid findings** across 54 programs — **3 High**, 17 Low — every one accepted by the team that owned the code
+- **HackenProof** leaderboard **#193**, 669 reputation
 - **113 rejected reports**, logged in the open — **55.8%** could have been stopped from the public record
 - Public credit from [Ledgity Yield](https://khomdev.org/record/ledgity-migration-boundary/) for a private yield-accounting disclosure
 
