@@ -2,7 +2,9 @@
 
 <img src="assets/khomdev-banner.gif" alt="KhomDev: blockchain security engineer, DeFi audits. Solana, NEAR, EVM, Rust." width="1200" />
 
-**New:** realism-gate and priorart are listed in [**pashov/ai-web3-security**](https://github.com/pashov/ai-web3-security), the Web3 security tools hub.
+**New:** [**No Sorry**](https://github.com/KhomDev/nosorry): a free Lean 4 course for smart-contract auditors, where a failed proof is a finding. [Write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-sorry-lean-4-for-smart-contract-auditors).
+
+**Listed:** realism-gate and priorart are listed in [**pashov/ai-web3-security**](https://github.com/pashov/ai-web3-security), the Web3 security tools hub.
 
 **Also new:** [**Rugproof**](https://github.com/KhomDev/rugproof): a free Solana security path, from Rust basics to code that can't be rugged.
 
@@ -32,7 +34,7 @@ Available for private audits · every finding proven on the real contracts
 
 ## Featured work
 
-Audit tools first, then the Solana learning path, then the Vyper and NEAR work. All links below are public and verified.
+Audit tools first, then the Solana and Lean learning paths, then the Vyper and NEAR work. All links below are public and verified.
 
 | Project | What it is | Links |
 | --- | --- | --- |
@@ -40,6 +42,7 @@ Audit tools first, then the Solana learning path, then the Vyper and NEAR work. 
 | **[priorart](https://github.com/KhomDev/priorart)** | Is it new, in scope, and payable? Local dossiers from the program files you already saved — known issues, prior audits, exclusion clauses, payout tiers. Retrieval only: it never says “duplicate”. v0.2.4. The 113-rejection dataset lives here. | [GitHub](https://github.com/KhomDev/priorart) · [crates.io](https://crates.io/crates/priorart) · [in pashov/ai-web3-security](https://github.com/pashov/ai-web3-security) · [in awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) |
 | **[suspect](https://github.com/KhomDev/suspect)** | Which assumption can an attacker break? Reads an Anchor program and prints an account-constraint map: per instruction, each account's constraints and guards, accounts with nothing bound, and instructions that disagree about the same state. Ranked attack hypotheses are experimental and off by default until they pass a published precision gate. v0.1.0, in development. | [GitHub](https://github.com/KhomDev/suspect) · [release](https://github.com/KhomDev/suspect/releases/tag/v0.1.0) · [write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/a-checklist-still-beats-my-solana-bug-hypothesis-generator) |
 | **[Rugproof](https://github.com/KhomDev/rugproof)** | From Rust basics to code that can't be rugged. A free Solana security path in five guides: Rust, accounts and PDAs, Anchor internals, auditing and the Agave runtime, then 16 bug classes and real exploits (Wormhole, Cashio, Mango and more) with vulnerable code next to the fix. Tested Rust exercises. | [GitHub](https://github.com/KhomDev/rugproof) |
+| **[No Sorry](https://github.com/KhomDev/nosorry)** | A failed proof is a finding. A free Lean 4 course for smart-contract auditors in ten modules: model a contract, state its security properties as theorems, prove them, and turn a stuck proof into an exploit. Seven real incidents (The DAO, Parity, BeautyChain, Hundred, Curve/Vyper, Balancer, Cetus) rebuilt as kernel-checked PoCs with fix theorems. 67 exercises; CI compiles every snippet and audits the axioms of 361 theorems. | [GitHub](https://github.com/KhomDev/nosorry) · [write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-sorry-lean-4-for-smart-contract-auditors) |
 | **[vyper-scales](https://github.com/KhomDev/vyper-scales)** | Open evidence tooling for Vyper: cross-contract seam coverage (`seamcheck`), compiler semantic diffs, and a signature compatibility matrix. Unparsed `extcall` / `raw_call` is `UNASSESSED`, not a silent skip. | [GitHub](https://github.com/KhomDev/vyper-scales) |
 | **[TriagePay](https://github.com/KhomDev/TriagePay)** | A policy wallet on NEAR for AI agents that pay per call (x402). The agent signs; the contract decides. Prompt-injected payees are refused on chain. | [GitHub](https://github.com/KhomDev/TriagePay) · [demo](https://triagepay-demo.vercel.app) |
 | **[Vibe Wallet](https://github.com/KhomDev/vibe-wallet)** | Talk to your NEAR wallet. Voice or text becomes a proposed transaction, limits in code check it, and nothing is signed until you confirm. Live on mainnet. | [GitHub](https://github.com/KhomDev/vibe-wallet) · [app](https://vibe-wallet-flame.vercel.app) |
@@ -55,6 +58,7 @@ Also public: the four Flywheel Vyper protocols on GitLab — [tare](https://gitl
 
 ## Latest research
 
+- **[No Sorry: a free Lean 4 course for smart-contract auditors, where a failed proof is a finding](https://paragraph.com/@yuriykhomenkov@gmail.com/no-sorry-lean-4-for-smart-contract-auditors)** (20 Dec 2026). What the course covers, how CI keeps the prose matched to compiled Lean, why `bv_decide` is not kernel-only when it calls its SAT solver, and what proofs about hand-written models do not tell you about deployed bytecode.
 - **[A checklist still beats my Solana bug-hypothesis generator. Here is what I’m shipping instead.](https://paragraph.com/@yuriykhomenkov@gmail.com/a-checklist-still-beats-my-solana-bug-hypothesis-generator)** (10 Dec 2026). Six measured rounds of suspect against a plain checklist: 0/17 against 3/17 on production bugs, and 10 of 320 planted protection removals noticed. Why generators that fire on deviation from a program's own code hit a ceiling, and why suspect 0.1.0 ships the account-constraint map instead.
 - **[My recall number was wrong twice: measuring what a PoC checker misses](https://paragraph.com/@yuriykhomenkov@gmail.com/my-recall-number-was-wrong-twice-measuring-what-a-poc)** (10 Dec 2026). Two withdrawn mutation-recall tables for realism-gate, a setup gate that hid 27 of 72 mutants, a fix measured on both axes before it shipped in 1.6.0, and a `--fail-on` gate that could not fail a build.
 
