@@ -95,6 +95,18 @@ I pin scope to a commit, try to break the invariants the protocol depends on, an
 
 ---
 
+## Open-source AI
+
+**[no-gpu-no-gatekeepers](https://github.com/KhomDev/no-gpu-no-gatekeepers)** — CPU-only, zero-slop contributor workflow and installable agent skill covering 10 core open-weights AI repositories (`llama.cpp`, `vllm`, `ollama`, `sglang`, `unsloth`, `open-webui`, `transformers`, `OpenHands`, `hermes-agent`, `atomic-agents`). [Repo](https://github.com/KhomDev/no-gpu-no-gatekeepers) · [Write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-gpu-no-gatekeepers)
+
+Merged pull requests from this workflow:
+
+| PR | Fix | Merged |
+| --- | --- | --- |
+| **[ggml-org/llama.cpp#35499](https://github.com/ggml-org/llama.cpp/pull/35499)** | Fix Hugging Face dataset URL regex and 404 `repo_url` generation in `gguf-py/gguf/metadata.py`. | 2026-12-22 |
+
+---
+
 ## Stack
 
 <p align="center">
