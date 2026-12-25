@@ -105,6 +105,7 @@ Merged pull requests from this workflow:
 | --- | --- | --- |
 | **[ggml-org/llama.cpp#35499](https://github.com/ggml-org/llama.cpp/pull/35499)** | Fix Hugging Face dataset URL regex and 404 `repo_url` generation in `gguf-py/gguf/metadata.py`. | 2026-12-22 |
 | **[embeddings-benchmark/mteb#6562](https://github.com/embeddings-benchmark/mteb/pull/6562)** | Correct the `category` of 18 audio and image classification and clustering tasks, so filtering by category finds them. | 2026-12-25 |
+| **[embeddings-benchmark/mteb#6561](https://github.com/embeddings-benchmark/mteb/pull/6561)** | Correct the reference links of 26 tasks that opened an unrelated paper or page. | 2026-12-25 |
 
 ---
 
