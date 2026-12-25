@@ -97,7 +97,7 @@ I pin scope to a commit, try to break the invariants the protocol depends on, an
 
 ## Open-source AI
 
-**[no-gpu-no-gatekeepers](https://github.com/KhomDev/no-gpu-no-gatekeepers)** — CPU-only, zero-slop contributor workflow and installable agent skill covering 10 core open-weights AI repositories (`llama.cpp`, `vllm`, `ollama`, `sglang`, `unsloth`, `open-webui`, `transformers`, `OpenHands`, `hermes-agent`, `atomic-agents`). [Repo](https://github.com/KhomDev/no-gpu-no-gatekeepers) · [Write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-gpu-no-gatekeepers)
+**[no-gpu-no-gatekeepers](https://github.com/KhomDev/no-gpu-no-gatekeepers)** — CPU-only, zero-slop contributor workflow and installable agent skill covering 23 core open-weights AI repositories (`llama.cpp`, `vllm`, `ollama`, `sglang`, `unsloth`, `open-webui`, `transformers`, `OpenHands`, `hermes-agent`, `atomic-agents`, `llguidance`, `auto-round`, `llm-compressor`, `xgrammar`, `openvino.genai`, `text-embeddings-inference`, `onnxruntime-genai`, `lm-evaluation-harness`, `opencompass`, `ktransformers`, `mteb`, `docling`, `atomic-agent`). [Repo](https://github.com/KhomDev/no-gpu-no-gatekeepers) · [Write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-gpu-no-gatekeepers)
 
 Merged pull requests from this workflow:
 
