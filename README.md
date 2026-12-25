@@ -26,7 +26,7 @@ Available for private audits · every finding proven on the real contracts
 
 [![HackenProof](https://img.shields.io/badge/HackenProof-20_paid_·_3_High_·_rank_%23193-e23b32?style=for-the-badge&labelColor=0c0b0a)](https://hackenproof.com/hackers/KhomDev)
 [![Rejections](https://img.shields.io/badge/Rejection_log-113_logged_·_55.8%25_preventable-f4f0e8?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/#dataset)
-[![Writing](https://img.shields.io/badge/Writing-31_articles-a39b90?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/research/)
+[![Writing](https://img.shields.io/badge/Writing-88_articles-a39b90?style=for-the-badge&labelColor=0c0b0a)](https://khomdev.org/research/)
 
 </div>
 
@@ -62,7 +62,7 @@ Also public: the four Flywheel Vyper protocols on GitLab — [tare](https://gitl
 - **[A checklist still beats my Solana bug-hypothesis generator. Here is what I’m shipping instead.](https://paragraph.com/@yuriykhomenkov@gmail.com/a-checklist-still-beats-my-solana-bug-hypothesis-generator)** (10 Dec 2026). Six measured rounds of suspect against a plain checklist: 0/17 against 3/17 on production bugs, and 10 of 320 planted protection removals noticed. Why generators that fire on deviation from a program's own code hit a ceiling, and why suspect 0.1.0 ships the account-constraint map instead.
 - **[My recall number was wrong twice: measuring what a PoC checker misses](https://paragraph.com/@yuriykhomenkov@gmail.com/my-recall-number-was-wrong-twice-measuring-what-a-poc)** (10 Dec 2026). Two withdrawn mutation-recall tables for realism-gate, a setup gate that hid 27 of 72 mutants, a fix measured on both axes before it shipped in 1.6.0, and a `--fail-on` gate that could not fail a build.
 
-All 31 articles: [khomdev.org/research](https://khomdev.org/research/).
+All 88 articles, 34 on Paragraph and 54 more on X: [khomdev.org/research](https://khomdev.org/research/).
 
 ---
 
