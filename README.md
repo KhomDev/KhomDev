@@ -111,6 +111,9 @@ Merged pull requests from this workflow:
 | **[docling-project/docling#6264](https://github.com/docling-project/docling/pull/6264)** | Convert italic Greek letters in Word and PowerPoint equations to LaTeX, so `𝛿` becomes `\delta`. | 2026-12-26 |
 | **[Eigenwise/atomic-agents#553](https://github.com/Eigenwise/atomic-agents/pull/553)** | Delete the temporary clone on Windows after the `atomic` CLI closes. | 2026-12-26 |
 | **[embeddings-benchmark/mteb#6586](https://github.com/embeddings-benchmark/mteb/pull/6586)** | Correct the `category` of 23 text classification and clustering tasks, so filtering by category finds them. | 2026-12-26 |
+| **[embeddings-benchmark/mteb#6607](https://github.com/embeddings-benchmark/mteb/pull/6607)** | Correct the release year of seven embedding models, based on their Hugging Face repositories. | 2026-12-26 |
+| **[embeddings-benchmark/mteb#6606](https://github.com/embeddings-benchmark/mteb/pull/6606)** | Correct the embedding size or memory use listed for seven models. | 2026-12-26 |
+| **[unslothai/unsloth#25311](https://github.com/unslothai/unsloth/pull/25311)** | Read LaTeX fractions without braces in the GRPO math reward, so `\frac12` counts as 0.5 instead of 12. | 2026-12-26 |
 
 ---
 
