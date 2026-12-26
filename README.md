@@ -110,6 +110,7 @@ Merged pull requests from this workflow:
 | **[embeddings-benchmark/mteb#6561](https://github.com/embeddings-benchmark/mteb/pull/6561)** | Correct the reference links of 26 tasks that opened an unrelated paper or page. | 2026-12-25 |
 | **[docling-project/docling#6264](https://github.com/docling-project/docling/pull/6264)** | Convert italic Greek letters in Word and PowerPoint equations to LaTeX, so `𝛿` becomes `\delta`. | 2026-12-26 |
 | **[Eigenwise/atomic-agents#553](https://github.com/Eigenwise/atomic-agents/pull/553)** | Delete the temporary clone on Windows after the `atomic` CLI closes. | 2026-12-26 |
+| **[embeddings-benchmark/mteb#6586](https://github.com/embeddings-benchmark/mteb/pull/6586)** | Correct the `category` of 23 text classification and clustering tasks, so filtering by category finds them. | 2026-12-26 |
 
 ---
 
