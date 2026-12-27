@@ -114,6 +114,8 @@ Merged pull requests from this workflow:
 | **[embeddings-benchmark/mteb#6607](https://github.com/embeddings-benchmark/mteb/pull/6607)** | Correct the release year of seven embedding models, based on their Hugging Face repositories. | 2026-12-26 |
 | **[embeddings-benchmark/mteb#6606](https://github.com/embeddings-benchmark/mteb/pull/6606)** | Correct the embedding size or memory use listed for seven models. | 2026-12-26 |
 | **[unslothai/unsloth#25311](https://github.com/unslothai/unsloth/pull/25311)** | Read LaTeX fractions without braces in the GRPO math reward, so `\frac12` counts as 0.5 instead of 12. | 2026-12-26 |
+| **[unslothai/unsloth#25312](https://github.com/unslothai/unsloth/pull/25312)** | Read mixed numbers in the GRPO math reward, so `3 1/2` counts as 3.5 instead of 0.5. | 2026-12-26 |
+| **[unslothai/unsloth#25449](https://github.com/unslothai/unsloth/pull/25449)** | Hide the whole login in a provider URL in the logs when the password contains `@`. | 2026-12-26 |
 
 ---
 
