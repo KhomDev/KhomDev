@@ -116,6 +116,9 @@ Merged pull requests from this workflow:
 | **[unslothai/unsloth#25311](https://github.com/unslothai/unsloth/pull/25311)** | Read LaTeX fractions without braces in the GRPO math reward, so `\frac12` counts as 0.5 instead of 12. | 2026-12-26 |
 | **[unslothai/unsloth#25312](https://github.com/unslothai/unsloth/pull/25312)** | Read mixed numbers in the GRPO math reward, so `3 1/2` counts as 3.5 instead of 0.5. | 2026-12-26 |
 | **[unslothai/unsloth#25449](https://github.com/unslothai/unsloth/pull/25449)** | Hide the whole login in a provider URL in the logs when the password contains `@`. | 2026-12-26 |
+| **[embeddings-benchmark/mteb#6610](https://github.com/embeddings-benchmark/mteb/pull/6610)** | Correct the descriptions of nine tasks, most of them copied from another dataset. | 2026-12-27 |
+| **[embeddings-benchmark/mteb#6613](https://github.com/embeddings-benchmark/mteb/pull/6613)** | Correct the license of 40 tasks whose datasets do not allow commercial use. | 2026-12-27 |
+| **[embeddings-benchmark/mteb#6609](https://github.com/embeddings-benchmark/mteb/pull/6609)** | Correct the citations of 11 tasks that cited an unrelated paper. | 2026-12-27 |
 
 ---
 
