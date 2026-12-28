@@ -91,9 +91,9 @@ I pin scope to a commit, try to break the invariants the protocol depends on, an
 
 ## Merged into AI audit tooling
 
-12 pull requests merged into [pashov/skills](https://github.com/pashov/skills), the Pashov Audit Group collection of AI audit skills. One line each on the [CV](https://khomdev.org/cv/).
+15 pull requests merged into [pashov/skills](https://github.com/pashov/skills), the Pashov Audit Group collection of AI audit skills. One line each on the [CV](https://khomdev.org/cv/).
 
-**pashov/skills** [#56](https://github.com/pashov/skills/pull/56), [#57](https://github.com/pashov/skills/pull/57), [#58](https://github.com/pashov/skills/pull/58), [#59](https://github.com/pashov/skills/pull/59), [#60](https://github.com/pashov/skills/pull/60), [#65](https://github.com/pashov/skills/pull/65), [#66](https://github.com/pashov/skills/pull/66), [#67](https://github.com/pashov/skills/pull/67), [#68](https://github.com/pashov/skills/pull/68), [#69](https://github.com/pashov/skills/pull/69), [#70](https://github.com/pashov/skills/pull/70), [#71](https://github.com/pashov/skills/pull/71)
+**pashov/skills** [#56](https://github.com/pashov/skills/pull/56), [#57](https://github.com/pashov/skills/pull/57), [#58](https://github.com/pashov/skills/pull/58), [#59](https://github.com/pashov/skills/pull/59), [#60](https://github.com/pashov/skills/pull/60), [#65](https://github.com/pashov/skills/pull/65), [#66](https://github.com/pashov/skills/pull/66), [#67](https://github.com/pashov/skills/pull/67), [#68](https://github.com/pashov/skills/pull/68), [#69](https://github.com/pashov/skills/pull/69), [#70](https://github.com/pashov/skills/pull/70), [#71](https://github.com/pashov/skills/pull/71), [#81](https://github.com/pashov/skills/pull/81), [#82](https://github.com/pashov/skills/pull/82), [#83](https://github.com/pashov/skills/pull/83)
 
 ---
 
