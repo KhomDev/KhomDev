@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="KhomDev — I find bugs in smart contracts before someone else does." width="1200" />
+<img src="assets/khomdev-banner.gif" alt="KhomDev: blockchain security engineer, DeFi audits. Solana, NEAR, EVM, Rust." width="1200" />
 
 # KhomDev
 
