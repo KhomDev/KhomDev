@@ -1,13 +1,5 @@
 <div align="center">
 
-<img src="assets/khomdev-banner.gif" alt="KhomDev: blockchain security engineer, DeFi audits. Solana, NEAR, EVM, Rust." width="1200" />
-
-**New:** [**No Sorry**](https://github.com/KhomDev/nosorry): a free Lean 4 course for smart-contract auditors, where a failed proof is a finding. [Write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-sorry-lean-4-for-smart-contract-auditors).
-
-**Listed:** realism-gate and priorart are listed in [**pashov/ai-web3-security**](https://github.com/pashov/ai-web3-security), the Web3 security tools hub.
-
-**Also new:** [**Rugproof**](https://github.com/KhomDev/rugproof): a free Solana security path, from Rust basics to code that can't be rugged.
-
 <img src="assets/banner.png" alt="KhomDev — I find bugs in smart contracts before someone else does." width="1200" />
 
 # KhomDev
@@ -15,12 +7,15 @@
 **I find bugs in smart contracts before someone else does.**
 
 Yuriy Khomenkov · independent smart contract security researcher  
-Available for private audits · every finding proven on the real contracts
+Open to full-time Blockchain / AI Security Engineering roles and private audits · every finding proven on the real contracts
 
 [khomdev.org](https://khomdev.org) ·
 [X @YKhomenkov](https://x.com/YKhomenkov) ·
 [HackenProof](https://hackenproof.com/hackers/KhomDev) ·
 [CV](https://khomdev.org/cv/)
+
+Shipped Rust security tooling — [realism-gate](https://github.com/KhomDev/realism-gate), [priorart](https://github.com/KhomDev/priorart) and [suspect](https://github.com/KhomDev/suspect) — with the measurements published.  
+38 pull requests merged upstream, including [foundry](https://github.com/foundry-rs/foundry/pull/19273), [rustsec](https://github.com/rustsec/rustsec/pull/1789), [solana-sdk](https://github.com/anza-xyz/solana-sdk/pull/1094) and [nearcore](https://github.com/near/nearcore/pull/16906).
 
 <br />
 
@@ -32,17 +27,32 @@ Available for private audits · every finding proven on the real contracts
 
 ---
 
+## Selected proof
+
+- [Ledgity Yield case study](https://khomdev.org/record/ledgity-migration-boundary/) — public credit for a private yield-accounting disclosure.
+- [foundry-rs/foundry#19273](https://github.com/foundry-rs/foundry/pull/19273) — `forge flatten`, `forge lint` and `forge selectors collision` name the path they could not resolve instead of printing a bare OS error.
+- [My recall number was wrong twice: measuring what a PoC checker misses](https://paragraph.com/@khomdev/my-recall-number-was-wrong-twice-measuring-what-a-poc) — two withdrawn mutation-recall tables for realism-gate, and the fix measured before it shipped.
+- [No Sorry](https://github.com/KhomDev/nosorry) — a free Lean 4 course for smart-contract auditors, where a failed proof is a finding.
+
+## A model may / A model never
+
+**A model may** read code with me, suggest leads, and argue for or against a candidate.
+
+**A model never** confirms a finding, sets a severity, writes a report, or sends anything.
+
+---
+
 ## Featured work
 
-Audit tools first, then the Solana and Lean learning paths, then the Vyper and NEAR work. All links below are public and verified.
+Audit tools first, then the Solana and Lean learning paths, then the Vyper and NEAR work. All links below are public and verified. MITNC-1.1: free for anyone — individuals, teams, and internal commercial use — just not for scrapers or capture.
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **[realism-gate](https://github.com/KhomDev/realism-gate)** | Does the proof prove the claim? A Rust CLI that reads Foundry, Solana and Move PoCs and binds each report claim to `SHOWN`, `NOT SHOWN`, `CONTRADICTED`, or `NOT CHECKABLE`. 20 rules, JSON/SARIF, a GitHub Action and a read-only MCP server. v1.8.1. | [GitHub](https://github.com/KhomDev/realism-gate) · [crates.io](https://crates.io/crates/realism-gate) · [in pashov/ai-web3-security](https://github.com/pashov/ai-web3-security) · [in awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) · [recall write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/my-recall-number-was-wrong-twice-measuring-what-a-poc) |
+| **[realism-gate](https://github.com/KhomDev/realism-gate)** | Does the proof prove the claim? A Rust CLI that reads Foundry, Solana and Move PoCs and binds each report claim to `SHOWN`, `NOT SHOWN`, `CONTRADICTED`, or `NOT CHECKABLE`. 20 rules, JSON/SARIF, a GitHub Action and a read-only MCP server. v1.8.1. | [GitHub](https://github.com/KhomDev/realism-gate) · [crates.io](https://crates.io/crates/realism-gate) · [in pashov/ai-web3-security](https://github.com/pashov/ai-web3-security) · [in awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) · [recall write-up](https://paragraph.com/@khomdev/my-recall-number-was-wrong-twice-measuring-what-a-poc) |
 | **[priorart](https://github.com/KhomDev/priorart)** | Is it new, in scope, and payable? Local dossiers from the program files you already saved — known issues, prior audits, exclusion clauses, payout tiers. Retrieval only: it never says “duplicate”. v0.2.5. The 113-rejection dataset lives here. | [GitHub](https://github.com/KhomDev/priorart) · [crates.io](https://crates.io/crates/priorart) · [in pashov/ai-web3-security](https://github.com/pashov/ai-web3-security) · [in awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) |
-| **[suspect](https://github.com/KhomDev/suspect)** | Which assumption can an attacker break? Lists what checks every account or state item at each entry point of a smart contract, and names two entry points when one enforces a relation that the other skips. Reads Solana (Anchor, Native, Pinocchio), Solidity (Foundry), Vyper, Move (Sui, Aptos) and CosmWasm. Offline, with JSON/SARIF output, an MCP server and an AI skill. A map, never a verdict: no severity, and the experimental bug guesses are off by default because they did not beat a plain checklist. An audit found wrong checks in the map: those are fixed, but 0.4.0 has other [known errors](https://github.com/KhomDev/suspect/blob/main/docs/limitations.md), so there is no accuracy rate until it is re-measured. v0.4.0, in development. | [GitHub](https://github.com/KhomDev/suspect) · [crates.io](https://crates.io/crates/suspect) · [release](https://github.com/KhomDev/suspect/releases/tag/v0.4.0) · [write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/a-checklist-still-beats-my-solana-bug-hypothesis-generator) |
+| **[suspect](https://github.com/KhomDev/suspect)** | Which assumption can an attacker break? Lists what checks every account or state item at each entry point of a smart contract, and names two entry points when one enforces a relation that the other skips. Reads Solana (Anchor, Native, Pinocchio), Solidity (Foundry), Vyper, Move (Sui, Aptos) and CosmWasm. Offline, with JSON/SARIF output, an MCP server and an AI skill. A map, never a verdict: no severity, and the experimental bug guesses are off by default because they did not beat a plain checklist. An audit found wrong checks in the map: those are fixed, but 0.4.0 has other [known errors](https://github.com/KhomDev/suspect/blob/main/docs/limitations.md), so there is no accuracy rate until it is re-measured. v0.4.0, in development. | [GitHub](https://github.com/KhomDev/suspect) · [crates.io](https://crates.io/crates/suspect) · [release](https://github.com/KhomDev/suspect/releases/tag/v0.4.0) · [write-up](https://paragraph.com/@khomdev/a-checklist-still-beats-my-solana-bug-hypothesis-generator) |
 | **[Rugproof](https://github.com/KhomDev/rugproof)** | From Rust basics to code that can't be rugged. A free Solana security path in five guides: Rust, accounts and PDAs, Anchor internals, auditing and the Agave runtime, then 16 bug classes and real exploits (Wormhole, Cashio, Mango and more) with vulnerable code next to the fix. Tested Rust exercises. | [GitHub](https://github.com/KhomDev/rugproof) |
-| **[No Sorry](https://github.com/KhomDev/nosorry)** | A failed proof is a finding. A free Lean 4 course for smart-contract auditors in ten modules: model a contract, state its security properties as theorems, prove them, and turn a stuck proof into an exploit. Seven real incidents (The DAO, Parity, BeautyChain, Hundred, Curve/Vyper, Balancer, Cetus) rebuilt as kernel-checked PoCs with fix theorems. 99 graded exercises; CI compiles every snippet and audits the axioms of 608 theorems. | [GitHub](https://github.com/KhomDev/nosorry) · [write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-sorry-lean-4-for-smart-contract-auditors) |
+| **[No Sorry](https://github.com/KhomDev/nosorry)** | A failed proof is a finding. A free Lean 4 course for smart-contract auditors in ten modules: model a contract, state its security properties as theorems, prove them, and turn a stuck proof into an exploit. Seven real incidents (The DAO, Parity, BeautyChain, Hundred, Curve/Vyper, Balancer, Cetus) rebuilt as kernel-checked PoCs with fix theorems. 99 graded exercises; CI compiles every snippet and audits the axioms of 608 theorems. | [GitHub](https://github.com/KhomDev/nosorry) · [write-up](https://paragraph.com/@khomdev/no-sorry-lean-4-for-smart-contract-auditors) |
 | **[vyper-scales](https://github.com/KhomDev/vyper-scales)** | Open evidence tooling for Vyper: cross-contract seam coverage (`seamcheck`), compiler semantic diffs, and a signature compatibility matrix. Unparsed `extcall` / `raw_call` is `UNASSESSED`, not a silent skip. | [GitHub](https://github.com/KhomDev/vyper-scales) |
 | **[TriagePay](https://github.com/KhomDev/TriagePay)** | A policy wallet on NEAR for AI agents that pay per call (x402). The agent signs; the contract decides. Prompt-injected payees are refused on chain. | [GitHub](https://github.com/KhomDev/TriagePay) · [demo](https://triagepay-demo.vercel.app) |
 | **[Vibe Wallet](https://github.com/KhomDev/vibe-wallet)** | Talk to your NEAR wallet. Voice or text becomes a proposed transaction, limits in code check it, and nothing is signed until you confirm. Live on mainnet. | [GitHub](https://github.com/KhomDev/vibe-wallet) · [app](https://vibe-wallet-flame.vercel.app) |
@@ -56,13 +66,21 @@ Also public: the four Flywheel Vyper protocols on GitLab — [tare](https://gitl
 
 ---
 
+## Merged upstream
+
+38 pull requests merged into production tooling and protocols, code and docs. Full list with one line each on the [CV](https://khomdev.org/cv/).
+
+**foundry-rs/foundry** [#18697](https://github.com/foundry-rs/foundry/pull/18697), [#19273](https://github.com/foundry-rs/foundry/pull/19273), [#19444](https://github.com/foundry-rs/foundry/pull/19444) · **foundry-rs/starknet-foundry** [#4729](https://github.com/foundry-rs/starknet-foundry/pull/4729) · **rustsec/rustsec** [#1789](https://github.com/rustsec/rustsec/pull/1789), [#1794](https://github.com/rustsec/rustsec/pull/1794), [#1808](https://github.com/rustsec/rustsec/pull/1808), [#1810](https://github.com/rustsec/rustsec/pull/1810) · **anza-xyz/solana-sdk** [#1094](https://github.com/anza-xyz/solana-sdk/pull/1094) · **anza-xyz/cargo-build-sbf** [#124](https://github.com/anza-xyz/cargo-build-sbf/pull/124), [#126](https://github.com/anza-xyz/cargo-build-sbf/pull/126), [#128](https://github.com/anza-xyz/cargo-build-sbf/pull/128) · **anza-xyz/wincode** [#528](https://github.com/anza-xyz/wincode/pull/528) · **LiteSVM/litesvm** [#468](https://github.com/LiteSVM/litesvm/pull/468) · **solana-foundation/surfpool** [#980](https://github.com/solana-foundation/surfpool/pull/980), [#981](https://github.com/solana-foundation/surfpool/pull/981) · **solana-foundation/kora** [#791](https://github.com/solana-foundation/kora/pull/791), [#803](https://github.com/solana-foundation/kora/pull/803), [#842](https://github.com/solana-foundation/kora/pull/842), [#856](https://github.com/solana-foundation/kora/pull/856) · **codama-idl/codama** [#1292](https://github.com/codama-idl/codama/pull/1292) · **near/nearcore** [#16906](https://github.com/near/nearcore/pull/16906), [#16943](https://github.com/near/nearcore/pull/16943), [#16962](https://github.com/near/nearcore/pull/16962) · **near/near-cli-rs** [#726](https://github.com/near/near-cli-rs/pull/726), [#731](https://github.com/near/near-cli-rs/pull/731), [#741](https://github.com/near/near-cli-rs/pull/741), [#766](https://github.com/near/near-cli-rs/pull/766) · **near/near-sdk-rs** [#1695](https://github.com/near/near-sdk-rs/pull/1695) · **near/mpc** [#5227](https://github.com/near/mpc/pull/5227), [#5243](https://github.com/near/mpc/pull/5243) · **near/near-token-rs** [#30](https://github.com/near/near-token-rs/pull/30) · **out-layer/outlayer** [#43](https://github.com/out-layer/outlayer/pull/43) · **x402-foundation/x402** [#4327](https://github.com/x402-foundation/x402/pull/4327), [#4342](https://github.com/x402-foundation/x402/pull/4342), [#4431](https://github.com/x402-foundation/x402/pull/4431), [#4481](https://github.com/x402-foundation/x402/pull/4481) · **modelcontextprotocol/rust-sdk** [#1758](https://github.com/modelcontextprotocol/rust-sdk/pull/1758)
+
+---
+
 ## Latest research
 
-- **[95% on the claims I fixed, 87% on the ones I hadn’t seen](https://paragraph.com/@yuriykhomenkov@gmail.com/suspect-map-accuracy-round-8)** (26 Dec 2026). Round 8 of suspect. Every known error in its Solana account map was fixed; on a new 60-claim sample it went from 51 right to 52, below the 90% bar set in advance. Why the 95% is a training score, and the surviving mutants CI found that the local run missed.
-- **[I finally checked my Solana map against the source. 36 of 62 claims were right.](https://paragraph.com/@yuriykhomenkov@gmail.com/suspect-map-accuracy-round-7)** (26 Dec 2026). Round 7 of suspect. The first audit of the map against the Rust source of seven public programs, by AI readers: what was wrong, the fixes, and the fresh sample (34 of 40) that missed the bar.
-- **[No Sorry: a free Lean 4 course for smart-contract auditors, where a failed proof is a finding](https://paragraph.com/@yuriykhomenkov@gmail.com/no-sorry-lean-4-for-smart-contract-auditors)** (20 Dec 2026). What the course covers, how CI keeps the prose matched to compiled Lean, why `bv_decide` is not kernel-only when it calls its SAT solver, and what proofs about hand-written models do not tell you about deployed bytecode.
-- **[A checklist still beats my Solana bug-hypothesis generator. Here is what I’m shipping instead.](https://paragraph.com/@yuriykhomenkov@gmail.com/a-checklist-still-beats-my-solana-bug-hypothesis-generator)** (10 Dec 2026). Six measured rounds of suspect against a plain checklist: 0/17 against 3/17 on production bugs, and 10 of 320 planted protection removals noticed. Why generators that fire on deviation from a program's own code hit a ceiling, and why suspect 0.1.0 ships the account-constraint map instead.
-- **[My recall number was wrong twice: measuring what a PoC checker misses](https://paragraph.com/@yuriykhomenkov@gmail.com/my-recall-number-was-wrong-twice-measuring-what-a-poc)** (10 Dec 2026). Two withdrawn mutation-recall tables for realism-gate, a setup gate that hid 27 of 72 mutants, a fix measured on both axes before it shipped in 1.6.0, and a `--fail-on` gate that could not fail a build.
+- **[95% on the claims I fixed, 87% on the ones I hadn’t seen](https://paragraph.com/@khomdev/suspect-map-accuracy-round-8)** (26 Dec 2026). Round 8 of suspect. Every known error in its Solana account map was fixed; on a new 60-claim sample it went from 51 right to 52, below the 90% bar set in advance. Why the 95% is a training score, and the surviving mutants CI found that the local run missed.
+- **[I finally checked my Solana map against the source. 36 of 62 claims were right.](https://paragraph.com/@khomdev/suspect-map-accuracy-round-7)** (26 Dec 2026). Round 7 of suspect. The first audit of the map against the Rust source of seven public programs, by AI readers: what was wrong, the fixes, and the fresh sample (34 of 40) that missed the bar.
+- **[No Sorry: a free Lean 4 course for smart-contract auditors, where a failed proof is a finding](https://paragraph.com/@khomdev/no-sorry-lean-4-for-smart-contract-auditors)** (20 Dec 2026). What the course covers, how CI keeps the prose matched to compiled Lean, why `bv_decide` is not kernel-only when it calls its SAT solver, and what proofs about hand-written models do not tell you about deployed bytecode.
+- **[A checklist still beats my Solana bug-hypothesis generator. Here is what I’m shipping instead.](https://paragraph.com/@khomdev/a-checklist-still-beats-my-solana-bug-hypothesis-generator)** (10 Dec 2026). Six measured rounds of suspect against a plain checklist: 0/17 against 3/17 on production bugs, and 10 of 320 planted protection removals noticed. Why generators that fire on deviation from a program's own code hit a ceiling, and why suspect 0.1.0 ships the account-constraint map instead.
+- **[My recall number was wrong twice: measuring what a PoC checker misses](https://paragraph.com/@khomdev/my-recall-number-was-wrong-twice-measuring-what-a-poc)** (10 Dec 2026). Two withdrawn mutation-recall tables for realism-gate, a setup gate that hid 27 of 72 mutants, a fix measured on both axes before it shipped in 1.6.0, and a `--fail-on` gate that could not fail a build.
 
 All 90 articles, 36 on Paragraph and 54 more on X: [khomdev.org/research](https://khomdev.org/research/).
 
@@ -81,14 +99,6 @@ I pin scope to a commit, try to break the invariants the protocol depends on, an
 
 ---
 
-## Merged upstream
-
-38 pull requests merged into production tooling and protocols, code and docs. Full list with one line each on the [CV](https://khomdev.org/cv/).
-
-**foundry-rs/foundry** [#18697](https://github.com/foundry-rs/foundry/pull/18697), [#19273](https://github.com/foundry-rs/foundry/pull/19273), [#19444](https://github.com/foundry-rs/foundry/pull/19444) · **foundry-rs/starknet-foundry** [#4729](https://github.com/foundry-rs/starknet-foundry/pull/4729) · **rustsec/rustsec** [#1789](https://github.com/rustsec/rustsec/pull/1789), [#1794](https://github.com/rustsec/rustsec/pull/1794), [#1808](https://github.com/rustsec/rustsec/pull/1808), [#1810](https://github.com/rustsec/rustsec/pull/1810) · **anza-xyz/solana-sdk** [#1094](https://github.com/anza-xyz/solana-sdk/pull/1094) · **anza-xyz/cargo-build-sbf** [#124](https://github.com/anza-xyz/cargo-build-sbf/pull/124), [#126](https://github.com/anza-xyz/cargo-build-sbf/pull/126), [#128](https://github.com/anza-xyz/cargo-build-sbf/pull/128) · **anza-xyz/wincode** [#528](https://github.com/anza-xyz/wincode/pull/528) · **LiteSVM/litesvm** [#468](https://github.com/LiteSVM/litesvm/pull/468) · **solana-foundation/surfpool** [#980](https://github.com/solana-foundation/surfpool/pull/980), [#981](https://github.com/solana-foundation/surfpool/pull/981) · **solana-foundation/kora** [#791](https://github.com/solana-foundation/kora/pull/791), [#803](https://github.com/solana-foundation/kora/pull/803), [#842](https://github.com/solana-foundation/kora/pull/842), [#856](https://github.com/solana-foundation/kora/pull/856) · **codama-idl/codama** [#1292](https://github.com/codama-idl/codama/pull/1292) · **near/nearcore** [#16906](https://github.com/near/nearcore/pull/16906), [#16943](https://github.com/near/nearcore/pull/16943), [#16962](https://github.com/near/nearcore/pull/16962) · **near/near-cli-rs** [#726](https://github.com/near/near-cli-rs/pull/726), [#731](https://github.com/near/near-cli-rs/pull/731), [#741](https://github.com/near/near-cli-rs/pull/741), [#766](https://github.com/near/near-cli-rs/pull/766) · **near/near-sdk-rs** [#1695](https://github.com/near/near-sdk-rs/pull/1695) · **near/mpc** [#5227](https://github.com/near/mpc/pull/5227), [#5243](https://github.com/near/mpc/pull/5243) · **near/near-token-rs** [#30](https://github.com/near/near-token-rs/pull/30) · **out-layer/outlayer** [#43](https://github.com/out-layer/outlayer/pull/43) · **x402-foundation/x402** [#4327](https://github.com/x402-foundation/x402/pull/4327), [#4342](https://github.com/x402-foundation/x402/pull/4342), [#4431](https://github.com/x402-foundation/x402/pull/4431), [#4481](https://github.com/x402-foundation/x402/pull/4481) · **modelcontextprotocol/rust-sdk** [#1758](https://github.com/modelcontextprotocol/rust-sdk/pull/1758)
-
----
-
 ## Merged into AI audit tooling
 
 15 pull requests merged into [pashov/skills](https://github.com/pashov/skills), the Pashov Audit Group collection of AI audit skills. One line each on the [CV](https://khomdev.org/cv/).
@@ -99,7 +109,7 @@ I pin scope to a commit, try to break the invariants the protocol depends on, an
 
 ## Open-source AI
 
-**[no-gpu-no-gatekeepers](https://github.com/KhomDev/no-gpu-no-gatekeepers)** — CPU-only, zero-slop contributor workflow and installable agent skill covering 23 core open-weights AI repositories (`llama.cpp`, `vllm`, `ollama`, `sglang`, `unsloth`, `open-webui`, `transformers`, `OpenHands`, `hermes-agent`, `atomic-agents`, `llguidance`, `auto-round`, `llm-compressor`, `xgrammar`, `openvino.genai`, `text-embeddings-inference`, `onnxruntime-genai`, `lm-evaluation-harness`, `opencompass`, `ktransformers`, `mteb`, `docling`, `atomic-agent`). [Repo](https://github.com/KhomDev/no-gpu-no-gatekeepers) · [Write-up](https://paragraph.com/@yuriykhomenkov@gmail.com/no-gpu-no-gatekeepers)
+**[no-gpu-no-gatekeepers](https://github.com/KhomDev/no-gpu-no-gatekeepers)** — CPU-only, zero-slop contributor workflow and installable agent skill covering 23 core open-weights AI repositories (`llama.cpp`, `vllm`, `ollama`, `sglang`, `unsloth`, `open-webui`, `transformers`, `OpenHands`, `hermes-agent`, `atomic-agents`, `llguidance`, `auto-round`, `llm-compressor`, `xgrammar`, `openvino.genai`, `text-embeddings-inference`, `onnxruntime-genai`, `lm-evaluation-harness`, `opencompass`, `ktransformers`, `mteb`, `docling`, `atomic-agent`). [Repo](https://github.com/KhomDev/no-gpu-no-gatekeepers) · [Write-up](https://paragraph.com/@khomdev/no-gpu-no-gatekeepers)
 
 Merged pull requests from this workflow:
 
@@ -144,7 +154,7 @@ Merged pull requests from this workflow:
 ## Elsewhere
 
 - Site — [khomdev.org](https://khomdev.org)
-- Writing — [khomdev.org/research](https://khomdev.org/research/) · [Paragraph](https://paragraph.com/@yuriykhomenkov@gmail.com)
+- Writing — [khomdev.org/research](https://khomdev.org/research/) · [Paragraph](https://paragraph.com/@khomdev)
 - X — [@YKhomenkov](https://x.com/YKhomenkov)
 - Email — [yuriykhomenkov@gmail.com](mailto:yuriykhomenkov@gmail.com)
 
