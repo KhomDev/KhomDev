@@ -36,9 +36,9 @@ Shipped Rust security tooling — [realism-gate](https://github.com/KhomDev/real
 
 ## A model may / A model never
 
-**A model may** read code with me, suggest leads, and argue for or against a candidate.
+**A model may** read code with me, suggest leads, propose a severity, and draft the report.
 
-**A model never** confirms a finding, sets a severity, writes a report, or sends anything.
+**A model never** submits anything or ships an unverified claim—I verify every PoC on the real contracts and sign off on every severity and report myself.
 
 ---
 
