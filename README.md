@@ -106,6 +106,8 @@ Merged pull requests from this workflow:
 | **[embeddings-benchmark/mteb#6632](https://github.com/embeddings-benchmark/mteb/pull/6632)** | Clear a result cache that holds a downloaded repository on Windows, instead of failing and leaving it partly deleted. | 2026-12-28 |
 | **[embeddings-benchmark/mteb#6633](https://github.com/embeddings-benchmark/mteb/pull/6633)** | Use the image-to-text prompt in `Fashion200kI2TRetrieval`, which had the prompt of the opposite task. | 2026-12-28 |
 | **[embeddings-benchmark/mteb#6634](https://github.com/embeddings-benchmark/mteb/pull/6634)** | Report a missing optional package as skipped in `mteb mock-run`, instead of stopping the run or counting it as a failure. | 2026-12-28 |
+| **[unslothai/unsloth#27176](https://github.com/unslothai/unsloth/pull/27176)** | Keep the minus in negative dollar amounts in the GRPO math reward, so `-\$5` counts as -5 instead of 5. | 2026-12-29 |
+| **[unslothai/unsloth#27232](https://github.com/unslothai/unsloth/pull/27232)** | Keep the prompts you type while Claude Code is still working when its chats are imported into Unsloth Studio. | 2026-12-29 |
 
 ## How I use AI
 
