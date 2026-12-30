@@ -108,6 +108,10 @@ Merged pull requests from this workflow:
 | **[embeddings-benchmark/mteb#6634](https://github.com/embeddings-benchmark/mteb/pull/6634)** | Report a missing optional package as skipped in `mteb mock-run`, instead of stopping the run or counting it as a failure. | 2026-12-28 |
 | **[unslothai/unsloth#27176](https://github.com/unslothai/unsloth/pull/27176)** | Keep the minus in negative dollar amounts in the GRPO math reward, so `-\$5` counts as -5 instead of 5. | 2026-12-29 |
 | **[unslothai/unsloth#27232](https://github.com/unslothai/unsloth/pull/27232)** | Keep the prompts you type while Claude Code is still working when its chats are imported into Unsloth Studio. | 2026-12-29 |
+| **[Eigenwise/atomic-agents#562](https://github.com/Eigenwise/atomic-agents/pull/562)** | Keep backslashes in STDIO commands on Windows, so `python C:\Users\me\server.py` starts instead of failing with a missing file. | 2026-12-30 |
+| **[Eigenwise/atomic-agents#567](https://github.com/Eigenwise/atomic-agents/pull/567)** | Fall back to the spoken language in the YouTube transcript tool when no language is given and a video has no English captions. | 2026-12-30 |
+| **[Eigenwise/atomic-agents#568](https://github.com/Eigenwise/atomic-agents/pull/568)** | Require every keyword when the arXiv tool sorts by date, so the newest papers match the topic instead of any one word. | 2026-12-30 |
+| **[Eigenwise/atomic-agents#569](https://github.com/Eigenwise/atomic-agents/pull/569)** | Find cities written as `London, UK`, `Austin, USA` or `Washington, DC` in the weather tool. | 2026-12-30 |
 
 ## How I use AI
 
