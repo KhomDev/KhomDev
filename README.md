@@ -115,6 +115,9 @@ Merged pull requests from this workflow:
 | **[docling-project/docling#6377](https://github.com/docling-project/docling/pull/6377)** | Convert `\ding{51}`, `\ding{55}` and `\checkmark` in LaTeX documents to ✓ and ✗, instead of an empty cell or the font code. | 2026-12-31 |
 | **[docling-project/docling#6379](https://github.com/docling-project/docling/pull/6379)** | Stop LaTeX `\phantom` from printing its argument, so `9.1\phantom{0}` stays 9.1 instead of 9.10. | 2026-12-31 |
 | **[Eigenwise/atomic-agents#543](https://github.com/Eigenwise/atomic-agents/pull/543)** | Keep menus, tables of contents and banners from replacing the article in the webpage scrapers. | 2026-12-31 |
+| **[openwaldo/waldo#68](https://github.com/openwaldo/waldo/pull/68)** | Stop a canceled training stream right away and report the cancellation, instead of waiting for the next shard to open or ending as if it had finished. | 2027-01-01 |
+| **[openwaldo/waldo#69](https://github.com/openwaldo/waldo/pull/69)** | Name the shard that `shard summary` cannot open, instead of an error without a path. | 2027-01-01 |
+| **[openwaldo/waldo#70](https://github.com/openwaldo/waldo/pull/70)** | Say what is wrong with an invalid compose file given to `model forecast`, instead of “no index.yaml found”. | 2027-01-01 |
 
 ## How I use AI
 
