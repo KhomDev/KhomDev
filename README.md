@@ -103,6 +103,9 @@ Merged pull requests from this workflow:
 | **[embeddings-benchmark/mteb#6610](https://github.com/embeddings-benchmark/mteb/pull/6610)** | Correct the descriptions of nine tasks, most of them copied from another dataset. | 2026-12-27 |
 | **[embeddings-benchmark/mteb#6613](https://github.com/embeddings-benchmark/mteb/pull/6613)** | Correct the license of 40 tasks whose datasets do not allow commercial use. | 2026-12-27 |
 | **[embeddings-benchmark/mteb#6609](https://github.com/embeddings-benchmark/mteb/pull/6609)** | Correct the citations of 11 tasks that cited an unrelated paper. | 2026-12-27 |
+| **[odysseus-dev/odysseus#7991](https://github.com/odysseus-dev/odysseus/pull/7991)** | Keep the length of calendar events that use `DURATION`, so a three-hour meeting no longer shows up as one hour. | 2027-01-02 |
+| **[odysseus-dev/odysseus#7993](https://github.com/odysseus-dev/odysseus/pull/7993)** | Keep the time zone of repeating events on CalDAV write-back and export, so a Friday event no longer moves to Thursday. | 2027-01-02 |
+| **[odysseus-dev/odysseus#7996](https://github.com/odysseus-dev/odysseus/pull/7996)** | Import contacts from Google Contacts and Outlook CSV exports, which added no contacts before. | 2027-01-02 |
 | **[embeddings-benchmark/mteb#6632](https://github.com/embeddings-benchmark/mteb/pull/6632)** | Clear a result cache that holds a downloaded repository on Windows, instead of failing and leaving it partly deleted. | 2026-12-28 |
 | **[embeddings-benchmark/mteb#6633](https://github.com/embeddings-benchmark/mteb/pull/6633)** | Use the image-to-text prompt in `Fashion200kI2TRetrieval`, which had the prompt of the opposite task. | 2026-12-28 |
 | **[embeddings-benchmark/mteb#6634](https://github.com/embeddings-benchmark/mteb/pull/6634)** | Report a missing optional package as skipped in `mteb mock-run`, instead of stopping the run or counting it as a failure. | 2026-12-28 |
